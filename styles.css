@@ -1,0 +1,58 @@
+:root{
+    --bg1: #0b1324;
+    --bg2: #132a4a;
+    --accent: #4f8cff;
+    --accent2: #7c5cff;
+}
+
+body{
+    margin: 0;
+    font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+}
+
+/*fondo de pantalla*/
+.hero{
+    min-height: 100vh;
+    color: white;
+    background:
+        radial-gradient(1200px 600px at 15% 20%, rgba(124,92,255,.35), transparent 55%),
+        radial-gradient(900px 500px at 90% 15%, rgba(79,140,255,.35), transparent 60%),
+        linear-gradient(135deg, var(--bg1), var(--bg2));
+    position: relative;
+    overflow: hidden;
+    padding: 48px 0;
+}
+
+.brand-dot{
+    color: var(--accent);
+    text-shadow: 0 0 24px rgba(79,140,255,.6);
+}
+
+.pill{
+    padding: 6px 10px;
+    border-radius: 999px;
+    background: rgba(255,255,255,.10);
+    border: 1px solid rgba(255,255,255,.16);
+}
+
+.hero-btn{
+    background: linear-gradient(90deg, var(--accent), var(--accent2));
+    border: 0;
+    box-shadow: 0 10px 30px rgba(79,140,255,.25);
+    transition: transform .15s ease, filter .15s ease;
+}
+
+.hero-btn:hover{
+    transform: translateY(-2px);
+    filter: brightness(1.05);
+}
+
+.hero-btn-outline{
+    border: 1px solid rgba(255,255,255,.35);
+    transition: transform .15s ease, background-color .15s ease;
+}
+
+.hero-btn-outline:hover{
+    transform: translateY(-2px);
+    background-color: rgba(255,255,255,.10);
+}
